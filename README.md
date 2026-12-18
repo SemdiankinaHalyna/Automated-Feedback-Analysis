@@ -63,29 +63,6 @@ The project follows a structured end-to-end pipeline for processing and analyzin
 ### 📊 Analytical Excel Dashboard
 ![Analytical Excel Dashboard](https://github.com/SemdiankinaHalyna/University-review-analysis/blob/main/Images/Dashboard.png)
 
-## Key Dashboard Insights
-
-### Sentiment Distribution
-- 🟢 **Positive:** 55.5%
-- 🔴 **Negative:** 36.4%
-- ⚪ **Neutral:** 8.1%
-
-### Main Issue Areas
-- Quality of education (largest share)
-- Academic process management
-- Attitude towards students
-
-### Issue Distribution (Top vs Bottom)
-- 📈 Quality of education: **28%** (highest)
-- 📉 Campus conditions: **11%** (lowest)
-
-### Temporal Trend (2009–2023)
-- Steady increase in issue-related feedback over time
-
-### Post-2023 Shift
-- 📉 Decrease in corruption-related mentions
-- 📈 Increase in academic process management concerns
-
 ## 💡 Limitations
 
 Results should be interpreted with caution, as online reviews may not fully represent the entire student population.
